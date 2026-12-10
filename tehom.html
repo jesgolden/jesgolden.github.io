@@ -1,21 +1,22 @@
 <!DOCTYPE html>
-<!--
-  ═══════════════ HOW TO EDIT THIS PAGE ═══════════════
-  Text lives between tags:   <p>Edit these words.</p>
-  Links look like:           <a href="PASTE-URL-HERE">visible text</a>
-  Never edit inside < >  except to swap a URL in quotes.
-  Search this file for "EDIT:" to find every spot waiting for your input.
-  Notes like this one are invisible on the live site.
-  ═════════════════════════════════════════════════════
--->
 
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Tehom: Foundations of Jewish Meditation — Jes Golden</title>
-<meta name="description" content="A six-week systematic introduction to Jewish meditation: what it is, where it comes from, and how it relates to Buddhist and secular mindfulness practice. Six Tuesdays, Nov 17–Dec 22, 2026, online.">
+<meta name="description" content="A six-week cohort introduction to Jewish meditation: what it is, where it comes from, and how to build a lasting practice. Six Tuesdays, February 2 to March 16, 2027, online.">
 <link rel="stylesheet" href="styles.css">
+<style>
+  /* Pricing cards at the bottom of the page */
+  .tiers { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.25rem; margin-top: 1.5rem; }
+  .tier { border: 1px solid rgba(0,0,0,0.12); border-radius: 12px; padding: 1.6rem 1.4rem; display: flex; flex-direction: column; background: #fff; }
+  .tier.featured { border-width: 2px; }
+  .tier .price { font-size: 2.2rem; line-height: 1.1; margin: 0.4rem 0 0.8rem; }
+  .tier p { flex-grow: 1; }
+  .tier .btn { align-self: flex-start; margin-top: 1rem; }
+  .pricing-notes { margin-top: 1.5rem; }
+</style>
 </head>
 <body>
 
@@ -36,12 +37,11 @@
 
 <section class="hero">
   <div class="hero-inner">
-    <span class="eyebrow">A six-week course</span>
+    <span class="eyebrow">A six-week course, Winter 2027 Cohort</span>
     <h1>Tehom: Foundations of Jewish Meditation</h1>
-    <p class="lede">A six-week systematic introduction to Jewish meditation—what it is, where it comes from, and how it relates to Buddhist and secular mindfulness practice.</p>
-    <p class="lede" style="font-size:1rem; color:var(--dusk);">Six Tuesdays · 7:00–8:15 PM ET / 4:00–5:15 PM PT · November 17–December 22, 2026 · Zoom · sliding scale, $180–360</p>
-    <!-- EDIT: STRIPE — this is your Tehom payment link. To change it, swap the URL in quotes. -->
-    <p style="margin-top:1.6rem;"><a class="btn" href="https://buy.stripe.com/8x25kCbvOcVV6s85fj7kc00">Register Now</a></p>
+    <p class="lede">A six-week systematic introduction to Jewish meditation—what it is, where it comes from, and how to build a practice that lasts.</p>
+    <p class="lede" style="font-size:1rem; color:var(--dusk);">Six Tuesdays, February 2 to March 16, 2027 (no class February 16). 7:00 to 8:30 PM ET / 4:00 to 5:30 PM PT on Zoom. Sliding scale, $270 to $540.</p>
+    <p style="margin-top:1.6rem;"><a class="btn" href="#register">Register Now</a></p>
   </div>
 </section>
 
@@ -52,19 +52,31 @@
         <span class="eyebrow">What is Tehom?</span>
       </aside>
       <div class="body-col">
-        <p>Tehom is the deep: the primordial waters of creation in the opening verses of Genesis. Tehom is a cohort-based program to gain the skills necessary to go beyond the surface level of Jewish meditation practice. <b>Tehom is part practice community and part systematic introduction to what Jewish meditation is and how to do it: we learn the foundations of this contemplative tradition while deepening our own consistent and ongoing practice in community.</b></p></p>
-          <p>Most people arrive at Jewish meditation either <b>from an interest or curiosity in Buddhist practice, or a Jewish life that they want to be more embodied and soulful.</b> Tehom is for both of these groups, as well as for <b>those who are just beginning to engage with Jewish practice</b> or those who have experienced Jewish meditation in one-off classes or on retreat and want to feel more at home in the practice, the philosophy, and the approach.</p>
-           <p>My own engagement with Judaism after a secular and assimilated upbringing began with Jewish meditation: before I knew the words, or when to sit or stand, I felt at home in the practice of attuning to the body, the breath, and awareness as expressions of divinity.</p>
-       <p>
-        <p>Jewish meditation has deep roots in Jewish text, prayer, and philosophy. As it is currently practiced, it builds on the writings, practices, and thoughts of various Kabbalistic and Hasidic thinkers: we orient to viewing Judaism as an inherently contemplative tradition, aimed at cultivating and sustaining awareness of divinity through action, ideas, and kavannot (intention).</p>
+        <p>Tehom is the deep: the primordial waters of creation in the opening verses of Genesis. Tehom is a cohort-based program to gain the skills necessary to go beyond the surface level of Jewish meditation practice. <b>Tehom is part practice community and part systematic introduction to what Jewish meditation is and how to do it: we learn the foundations of this contemplative tradition while deepening our own consistent and ongoing practice in community.</b></p>
+        <p>Most people arrive at Jewish meditation either <b>from an interest or curiosity in Buddhist practice, or a Jewish life that they want to be more embodied and soulful.</b> Tehom is for both of these groups, as well as for <b>those who are just beginning to engage with Jewish practice</b> or those who have experienced Jewish meditation in one-off classes or on retreat and want to feel more at home in the practice, the philosophy, and the approach.</p>
+        <p>My own engagement with Judaism after a secular and assimilated upbringing began with Jewish meditation: before I knew the words, or when to sit or stand, I felt at home in the practice of attuning to the body, the breath, and awareness as expressions of divinity.</p>
+        <p>Jewish meditation has deep roots in Jewish text, prayer, and philosophy. As it is currently practiced, it builds on the writings, practices, and thoughts of various Kabbalistic and Hasidic thinkers: we orient to viewing Judaism as an inherently contemplative tradition, aimed at cultivating and sustaining awareness of divinity through action, ideas, and <i>kavannot</i> (intention).</p>
         <p>Unlike Buddhism, which has an unbroken lineage, previous generations of Hasidic teachers were lost due to genocide and migration. The spread of Buddhism in the West has allowed recent generations of Jewish rabbis and contemplatives to begin to understand some of the states, stages, and contemplative development embedded in these texts. Teachers like Rabbi Dr. James Jacobson-Maisels, Founder &amp; Spiritual Director of Or HaLev, have called this <b>spiritual archaeology.</b> This class orients practitioners to this important part of our lineage. We will ground ourselves deeply in the foundational Hasidic ideas underlying contemporary approaches to Jewish meditation while exploring where Jewish contemplative practice overlaps with Buddhist and secular mindfulness and where it diverges.</p>
-      
       </div>
     </div>
   </div>
 </section>
 
 <section class="section tint">
+  <div class="section-inner">
+    <div class="commented">
+      <aside class="margin-note">
+        <span class="eyebrow">Our first cohort</span>
+      </aside>
+      <div class="body-col">
+        <p>Tehom's first cohort, in fall 2026, filled with over twenty participants, including therapists, psychiatrists, lawyers, longtime meditators, and people brand new to Jewish practice. We explored texts on the legacy of Jewish meditation, the Hasidic idea that divinity is everywhere, and non-duality.</p>
+        <p>This winter's cohort features more time for practice and discussion, a growing library of recorded meditations to support you between sessions, and a WhatsApp group to share ongoing insights about practice.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
   <div class="section-inner">
     <div class="commented">
       <aside class="margin-note">
@@ -82,52 +94,53 @@
   </div>
 </section>
 
-<section class="section">
+<section class="section tint">
   <div class="section-inner">
     <div class="commented">
       <aside class="margin-note">
         <span class="eyebrow">What will the course explore?</span>
       </aside>
       <div class="body-col">
-        <p>Over six weeks, we move through the foundations in sequence. Weeks 4–6 turn to the key Kabbalistic and Hasidic ideas beneath the practice.</p>
+        <p>Over six weeks, we move from the foundations of contemplative practice through Kabbalah and Hasidism. We apply teachings on <i>chesed</i> (lovingkindness) and non-duality to support the growth, structure, and arc of your home practice into a Jewish contemplative life. Each week pairs a carefully chosen text, read at home, with a practice.</p>
         <div class="offerings">
           <div class="offering">
             <span class="eyebrow">Week One</span>
             <h3>What Jewish meditation is</h3>
-            <p>The landscape of practices, and how the tradition understands attention and its objects. We focus on foundational embodied practices of awareness.</p>
+            <p>We discuss the landscape of Jewish contemplative practice and where it comes from, and explore the idea of “spiritual archaeology” underlying the practice we know as Jewish meditation. We practice with the Piaseczner Rebbe's instruction to “learn how to look” and build foundational practices of breath and bodily awareness.</p>
           </div>
           <div class="offering">
             <span class="eyebrow">Week Two</span>
-            <h3>The body and the breath</h3>
-            <p>How Buddhism and Judaism understand embodiment, in conversation with contemporary work on interoception, perception, and somatic psychology. We begin to focus on how to orient to the body and emotions in practice.</p>
+            <h3>Kabbalah's map: love and boundaries</h3>
+            <p>We learn to identify the <i>sefirot</i> as qualities of experience: in the body, in awareness, and in the world. We explore the Kabbalistic creation story of a world made of shattered light (<i>shevirat ha-kelim</i>, the breaking of the vessels). We focus on <i>chesed</i> (lovingkindness) and <i>gevurah</i> (strength, boundaries), and how they differ from Buddhist <i>metta</i> (lovingkindness).</p>
           </div>
           <div class="offering">
             <span class="eyebrow">Week Three</span>
-            <h3>Text as contemplative practice</h3>
-            <p>Engaging text in a heart-first way, as an object of contemplation intended to feed practice and life; unlearning the model of "devour as much information as quickly as possible." We track our sensations, responses, curiosities, and challenges, and observe how text and ideas can feed practice beyond this course.</p>
+            <h3>Hasidism: meeting all that arises</h3>
+            <p>The Baal Shem Tov and his students taught that distracting thoughts and difficult feelings are fallen sparks meant to guide us, rather than enemies to be banished from practice. We learn the Hasidic practice of surrender, separation, and sweetening (<i>hachna'ah</i>, <i>havdalah</i>, <i>hamtakah</i>) for what we encounter in life and in practice.</p>
           </div>
           <div class="offering">
             <span class="eyebrow">Week Four</span>
-            <h3>Divinity and devekut</h3>
-            <p>Non-dual perspectives on the Divine in Judaism, how to practice devekut (cleaving to the Divine) and how devekut can infuse formal and informal practice.</p>
+            <h3>Non-dual divinity</h3>
+            <p>Jewish contemplative practice engages with understandings of the Divine beyond a personal God: <i>Ein Sof</i> (the Infinite), <i>ayin</i> (divine nothingness), and the Hasidic teaching that divinity fills all things.</p>
           </div>
           <div class="offering">
             <span class="eyebrow">Week Five</span>
-            <h3>Chesed</h3>
-            <p>The foundation of lovingkindness in our Jewish contemplative tradition and its relation to metta (in Buddhism); introduction to belovedness and blessing practice.</p>
+            <h3><i>Devekut</i>: cleaving to the Divine</h3>
+            <p>Our Hasidic sages practiced <i>devekut</i> in prayer and in daily life. We explore what it means to draw close to the Divine if everything is divine, and explore pathways to an “answer” through formal and informal awareness-based practices.</p>
           </div>
           <div class="offering">
             <span class="eyebrow">Week Six</span>
-            <h3>Middot and integration</h3>
-            <p>Practice as woven into a larger ethics and way of being in relationship; contemplating particular middot; carrying practice off the cushion into ordinary Jewish life.</p>
+            <h3>A contemplative Jewish life</h3>
+            <p>We experiment with bringing practice into prayer, <i>mitzvot</i> (commandments), and everyday life. We gather what we've learned into a sustainable personal practice and talk about how to keep practicing and building a contemplative Jewish life after Tehom ends.</p>
           </div>
         </div>
+        <p style="margin-top:1rem; font-size:0.95rem;"><i>Weekly themes may shift depending on the needs of the group.</i></p>
       </div>
     </div>
   </div>
 </section>
 
-<section class="section tint">
+<section class="section">
   <div class="section-inner">
     <div class="commented">
       <aside class="margin-note">
@@ -136,9 +149,10 @@
       <div class="body-col">
         <p>You leave with:</p>
         <ul>
+          <li><strong>A formal practice</strong>: clear guidance on how to establish a consistent daily sit, and support for the challenges that come up along the way.</li>
           <li><strong>Discernment</strong>: the ability to be with bodily sensations rather than to believe the story in every experience; the ability to look at old patterns and reactions with fresh awareness.</li>
           <li><strong>Fluency</strong> in knowing and feeling what Jewish meditation is—its ideas, lineages, and practices.</li>
-          <li><strong>Devekut</strong> as foundational to Jewish mindfulness: the skills to return to awareness of divinity in everyday experience on and off the cushion.</li>
+          <li><strong><i>Devekut</i></strong> as foundational to Jewish mindfulness: the skills to return to awareness of divinity in everyday experience on and off the cushion.</li>
           <li><strong>Integration</strong>: understanding the framework of Jewish contemplative practice as a way of life; carrying <i>chesed</i> (lovingkindness) &amp; <i>middot</i> (character trait) practice into everyday life.</li>
           <li><strong>A community of practice</strong>: a learning and practice community that sustains and can kick off a long-term consistent practice.</li>
         </ul>
@@ -147,21 +161,24 @@
   </div>
 </section>
 
-<section class="section">
+<section class="section tint">
   <div class="section-inner">
     <div class="commented">
       <aside class="margin-note">
         <span class="eyebrow">What a session looks like</span>
       </aside>
       <div class="body-col">
-        <p>Each Tuesday runs 75 minutes, where we begin with a sit, a teaching that frames the week's theme, a piece of text we sit with together, a guided practice, and spacious time to reflect on the guided practice as well as how our own practices at home are going.</p>
-        <p>Between sessions, there's an option to be paired with a chevruta (learning partner) to go deeper with the texts and have accountability around a regular formal practice. I'm available for questions between sessions, and for a longer individual deep-dive, participants can schedule a meditation coaching call at a 20% discount.</p>
+        <p>Each Tuesday runs 90 minutes. We begin with a sit, followed by a teaching that frames the week's theme, a piece of text we sit with together, a guided practice, and spacious time to reflect on the practice and on how our practice at home is going. All sessions are recorded.</p>
+        <p><strong>Office hours.</strong> After every class, I stay on for office hours: time to ask questions about your practice, talk through what's coming up when you sit, or get help building a routine that works for your life.</p>
+        <p><strong>A library of guided meditations.</strong> You'll have access to a growing library of recorded guided meditations, including the practices from each class, so you can keep practicing between sessions and after the course ends.</p>
+        <p><strong>Community.</strong> Tehom is a cohort, not a lecture series. You'll practice and learn alongside a small community through a WhatsApp group between sessions and the option to be paired with a <i>chevruta</i> (learning partner) for deeper study and accountability around a regular practice.</p>
+        <p>For a longer individual deep-dive, participants can schedule a meditation coaching call at a 20% discount.</p>
       </div>
     </div>
   </div>
 </section>
 
-<section class="section tint">
+<section class="section">
   <div class="section-inner">
     <div class="commented">
       <aside class="margin-note">
@@ -181,29 +198,10 @@
             <blockquote>"I have learned to simultaneously thank my mind for doing its job beautifully, while also questioning its validity. Just because I thought it doesn’t make it true. If we can release the story behind the sensation or release our grip on the thought itself, then we can simply be with the present moment."</blockquote>
             <cite><a href="https://www.meirahealing.com/blog-3-1/who-am-i-really">Dr. Marisa Kassimir, ND, Meira Healing</a></cite>
           </div>
-  <div class="testimonial">
+          <div class="testimonial">
             <blockquote>"Jes was heart and body, holding us in space and sprinkling in a wealth of wisdom."</blockquote>
             <cite>Participant, IJS Young Adult Retreat, 2024</cite>
           </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="section-inner">
-    <div class="commented">
-      <aside class="margin-note">
-        <span class="eyebrow">The details</span>
-      </aside>
-      <div class="body-col">
-        <div class="workshop-card">
-          <p><strong>When:</strong> Six Tuesdays, November 17–December 22, 2026, 7:00–8:15 PM ET / 4:00–5:15 PM PT.</p>
-          <p><strong>Where:</strong> Zoom with recordings available.</p>
-          <p><strong>Cost:</strong> Sliding scale, $180-360, choose the rate that best fits your means.</p>
-          <!-- EDIT: STRIPE — same Tehom payment link as the other buttons. -->
-          <p><a class="btn" href="https://buy.stripe.com/8x25kCbvOcVV6s85fj7kc00">Register Now</a></p>
         </div>
       </div>
     </div>
@@ -214,7 +212,6 @@
   <div class="section-inner">
     <div class="commented">
       <aside class="margin-note">
-        <!-- EDIT: HEADSHOT — uses the same jes-headshot.jpg as your other pages. -->
         <figure class="portrait-frame">
           <img class="portrait" src="jes-headshot.jpg" alt="Jes Golden">
         </figure>
@@ -227,17 +224,37 @@
   </div>
 </section>
 
-<section class="section">
+<section class="section" id="register">
   <div class="section-inner">
-    <div class="commented">
-      <aside class="margin-note">
-        <span class="eyebrow">Timing</span>
-      </aside>
-      <div class="body-col">
-        <p>Tehom starts November 17, registration closes November 15.</p>
-        <!-- EDIT: STRIPE — same Tehom payment link as the other buttons. -->
-        <p><a class="btn" href="https://buy.stripe.com/8x25kCbvOcVV6s85fj7kc00">Register Now</a></p>
+    <span class="eyebrow">Register</span>
+    <h2>Join the Winter 2027 Cohort</h2>
+    <p><strong>Six Tuesdays, February 2 to March 16, 2027</strong> (no class February 16), 7:00 to 8:30 PM ET / 4:00 to 5:30 PM PT, on Zoom. All sessions are recorded.</p>
+    <p>Choose the rate that fits your means.</p>
+
+    <div class="tiers">
+      <div class="tier">
+        <span class="eyebrow">Stream</span>
+        <div class="price">$270</div>
+        <p>The Stream rate is offered if the full cost isn't possible right now.</p>
+        <a class="btn" href="https://buy.stripe.com/9B6cN4eI09JJ2bS5fj7kc01">Register at $270</a>
       </div>
+      <div class="tier featured">
+        <span class="eyebrow">River</span>
+        <div class="price">$360</div>
+        <p>The River rate reflects the true cost of the course.</p>
+        <a class="btn" href="https://buy.stripe.com/6oUaEWdDWaNN3fWcHL7kc03">Register at $360</a>
+      </div>
+      <div class="tier">
+        <span class="eyebrow">Wellspring</span>
+        <div class="price">$540</div>
+        <p>The Wellspring rate directly supports scholarship spots.</p>
+        <a class="btn" href="https://buy.stripe.com/5kQ9AS57q4pp3fW7nr7kc04">Register at $540</a>
+      </div>
+    </div>
+
+    <div class="pricing-notes">
+      <p><strong>Need-based scholarships</strong> are available for a limited number of spots. Email me at <a href="mailto:jes@jesgolden.com">jes@jesgolden.com</a> for scholarship rates.</p>
+      <p><strong>Registration closes January 29</strong>, or when the cohort is full.</p>
     </div>
   </div>
 </section>
@@ -245,10 +262,6 @@
 </main>
 
 <footer class="footer">
-  <!-- Newsletter signup — submits invisibly to a hidden iframe so the page never navigates and
-       Mailchimp's confirmation page never appears. Two invisible honeypots guard against bots.
-       Pair with double opt-in in Mailchimp (Audience > Settings) for real protection.
-       This whole <footer> block is identical on every page — paste it into each one. -->
   <div class="footer-top">
     <h2 class="footer-signup-title">Get updates on opportunities to practice &amp; reflections on the body &amp; ways of knowing</h2>
     <form class="signup-form" id="newsletter-form" action="https://jesheppler.us21.list-manage.com/subscribe/post?u=e505378b7c51a355b4636ad74&amp;id=9735d9837b&amp;f_id=005ba4e6f0" method="post" target="mc-hidden-frame">
@@ -256,17 +269,13 @@
       <input type="text" name="LNAME" placeholder="Last name" aria-label="Last name" autocomplete="family-name">
       <input type="email" name="EMAIL" placeholder="Email address" aria-label="Email address" autocomplete="email" required>
       <button class="btn btn-sage" type="submit">Subscribe</button>
-      <!-- Mailchimp bot detection — do not remove -->
       <div aria-hidden="true" style="position: absolute; left: -5000px;">
         <input type="text" name="b_e505378b7c51a355b4636ad74_9735d9837b" tabindex="-1" value="">
       </div>
-      <!-- Second honeypot — real people never fill this in; bots do -->
       <div aria-hidden="true" style="position: absolute; left: -5000px;">
         <input type="text" name="contact_url" tabindex="-1" autocomplete="off" value="">
       </div>
     </form>
-    <!-- EDIT: this copy assumes double opt-in is ON in Mailchimp. If you keep single opt-in,
-         change the line below to: Thank you for signing up! -->
     <p id="newsletter-thanks" class="signup-thanks" style="display:none;">Thank you—please check your inbox and click the confirmation link to finish subscribing.</p>
     <iframe name="mc-hidden-frame" style="display:none;" title="hidden"></iframe>
   </div>
