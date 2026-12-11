@@ -16,15 +16,10 @@
 <title>Contact — Jes Golden</title>
 <meta name="description" content="Get in touch about sits, classes, workshops, speaking, or mentorship.">
 <link rel="stylesheet" href="styles.css">
-<style>
-  .contact-signup{padding:1.6rem clamp(1.25rem,5vw,4rem);background:var(--ice);border-bottom:1px solid var(--rule);text-align:center}
-  .contact-signup .footer-signup-title{color:var(--dusk);font-size:1.15rem;margin-bottom:.9rem}
-  .contact-signup .signup-form input{border-color:var(--rule)}
-  .contact-signup .signup-form input:focus-visible{outline-color:var(--cerulean)}
-  .contact-signup .signup-thanks{color:var(--dusk)}
-</style>
 </head>
 <body>
+
+<div class="announce"><a href="#newsletter">Get updates on classes, retreats &amp; writing | <span class="go">Subscribe &rarr;</span></a></div>
 
 <header class="nav">
   <div class="wordmark"><a href="index.html">jes <span class="surname">golden</span></a></div>
@@ -39,29 +34,6 @@
 </header>
 
 <main>
-
-<!-- Newsletter band — same Mailchimp form as the homepage footer. -->
-<section class="contact-signup">
-  <div class="section-inner">
-    <h2 class="footer-signup-title">Get updates on opportunities to practice &amp; reflections on the body &amp; ways of knowing</h2>
-    <form class="signup-form" id="newsletter-form" action="https://jesheppler.us21.list-manage.com/subscribe/post?u=e505378b7c51a355b4636ad74&amp;id=9735d9837b&amp;f_id=005ba4e6f0" method="post">
-      <input type="text" name="FNAME" placeholder="First name" aria-label="First name" autocomplete="given-name">
-      <input type="text" name="LNAME" placeholder="Last name" aria-label="Last name" autocomplete="family-name">
-      <input type="email" name="EMAIL" placeholder="Email address" aria-label="Email address" autocomplete="email" required>
-      <button class="btn" type="submit">Subscribe</button>
-      <!-- Mailchimp bot detection — do not remove -->
-      <div aria-hidden="true" style="position: absolute; left: -5000px;">
-        <input type="text" name="b_e505378b7c51a355b4636ad74_9735d9837b" tabindex="-1" value="">
-      </div>
-      <!-- Second honeypot — real people never fill this in; bots do -->
-      <div aria-hidden="true" style="position: absolute; left: -5000px;">
-        <input type="text" name="contact_url" tabindex="-1" autocomplete="off" value="">
-      </div>
-    </form>
-    <!-- Shows Mailchimp's real response: success or the actual error -->
-    <p id="newsletter-msg" class="signup-thanks" role="status" aria-live="polite" style="display:none;"></p>
-  </div>
-</section>
 
 <section class="hero" style="padding-bottom: 1.5rem;">
   <div class="hero-inner">
@@ -114,6 +86,31 @@
 </main>
 
 <footer class="footer">
+  <!-- Newsletter signup — sends the signup to Mailchimp in the background and shows
+       Mailchimp's real answer: a success message, or the actual error if something fails.
+       Two invisible honeypots guard against bots; double opt-in is ON in Mailchimp.
+       IMPORTANT: reCAPTCHA must be OFF in Mailchimp (Audience > Settings > Audience name
+       and defaults) or signups will be blocked.
+       This whole <footer> block is identical on every page — paste it into each one. -->
+  <div class="footer-top" id="newsletter">
+    <h2 class="footer-signup-title">Get updates on opportunities to practice &amp; reflections on the body &amp; ways of knowing</h2>
+    <form class="signup-form" id="newsletter-form" action="https://jesheppler.us21.list-manage.com/subscribe/post?u=e505378b7c51a355b4636ad74&amp;id=9735d9837b&amp;f_id=005ba4e6f0" method="post">
+      <input type="text" name="FNAME" placeholder="First name" aria-label="First name" autocomplete="given-name">
+      <input type="text" name="LNAME" placeholder="Last name" aria-label="Last name" autocomplete="family-name">
+      <input type="email" name="EMAIL" placeholder="Email address" aria-label="Email address" autocomplete="email" required>
+      <button class="btn btn-sage" type="submit">Subscribe</button>
+      <!-- Mailchimp bot detection — do not remove -->
+      <div aria-hidden="true" style="position: absolute; left: -5000px;">
+        <input type="text" name="b_e505378b7c51a355b4636ad74_9735d9837b" tabindex="-1" value="">
+      </div>
+      <!-- Second honeypot — real people never fill this in; bots do -->
+      <div aria-hidden="true" style="position: absolute; left: -5000px;">
+        <input type="text" name="contact_url" tabindex="-1" autocomplete="off" value="">
+      </div>
+    </form>
+    <!-- Shows Mailchimp's real response: success or the actual error -->
+    <p id="newsletter-msg" class="signup-thanks" role="status" aria-live="polite" style="display:none;"></p>
+  </div>
   <div class="footer-inner">
     <div class="wordmark">jes <span class="surname">golden</span></div>
     <nav aria-label="Footer">
