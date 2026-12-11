@@ -24,13 +24,18 @@
 <!-- <meta property="og:image" content="https://jesgolden.com/jes-preview.jpg"> -->
 <link rel="stylesheet" href="styles.css">
 <style>
-  .tehom-feature{margin:2.4rem 0 0;padding:1.8rem 2rem;border:1px solid var(--cerulean);border-left:4px solid var(--cerulean);background:var(--ice)}
-  .tehom-feature > .eyebrow{display:block;margin-bottom:.7rem}
-  .tehom-feature h2{font-family:var(--serif);font-weight:400;font-size:clamp(1.5rem,3vw,1.9rem);line-height:1.25;color:var(--dusk);margin-bottom:.6rem}
-  .tehom-feature p{font-size:1rem;max-width:var(--measure)}
+  .tehom-feature{position:relative;overflow:hidden;margin:2.4rem 0 0;padding:2.2rem 2.4rem 0;background:var(--dusk);color:var(--ice)}
+  .tehom-feature > .eyebrow{display:block;margin-bottom:.7rem;color:var(--sage)}
+  .tehom-feature .he{position:absolute;right:2.4rem;top:1.6rem;font-family:var(--serif);font-size:clamp(2.5rem,6vw,4.5rem);line-height:1;color:var(--sage);direction:rtl}
+  .tehom-feature h2{font-family:var(--serif);font-weight:400;font-size:clamp(1.6rem,3.2vw,2.2rem);line-height:1.2;color:#fff;margin-bottom:.7rem;max-width:30ch}
+  .tehom-feature h2 em{font-size:1.25em}
+  .tehom-feature p{font-size:1rem;max-width:var(--measure);color:var(--ice)}
+  .tehom-feature p strong{color:#fff}
   .tehom-feature p + p{margin-top:.5rem}
-  .tehom-feature .tehom-actions{margin-top:1.2rem;display:flex;gap:1.5rem;align-items:center;flex-wrap:wrap}
-  .tehom-feature .tehom-actions a:not(.btn){font-family:var(--sans);font-size:var(--text-label);font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+  .tehom-feature .tehom-actions{margin-top:1.3rem;display:flex;gap:1.5rem;align-items:center;flex-wrap:wrap}
+  .tehom-feature .tehom-actions a:not(.btn){font-family:var(--sans);font-size:var(--text-label);font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--sage)}
+  .tehom-feature .waves{display:block;width:calc(100% + 4.8rem);margin:1.8rem -2.4rem 0;height:70px}
+  @media (max-width:640px){.tehom-feature .he{position:static;display:block;margin-bottom:.6rem}}
 </style>
 </head>
 <body>
@@ -73,11 +78,16 @@
     </div>
 
     <div class="tehom-feature">
+      <div class="he" lang="he" aria-hidden="true">תְּהוֹם</div>
       <span class="eyebrow">Registration open | Winter 2027 cohort</span>
-      <h2>Tehom: Foundations of Jewish Meditation</h2>
+      <h2><em>Tehom:</em> Foundations of Jewish Meditation</h2>
       <p>A six-week course on what Jewish meditation is, where it comes from, and how to make it your own.</p>
       <p><strong>Six Tuesdays, February 2 to March 16, 2027</strong> (no class February 16). 7:00 to 8:30 PM ET on Zoom. Sliding scale, $270 to $540.</p>
-      <p class="tehom-actions"><a class="btn" href="tehom.html">Register now</a> <a href="tehom.html">Learn more &rarr;</a></p>
+      <p class="tehom-actions"><a class="btn btn-sage" href="tehom.html">Register now</a> <a href="tehom.html">Learn more &rarr;</a></p>
+      <svg class="waves" viewBox="0 0 1200 70" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 25 C 200 0, 400 50, 600 25 S 1000 0, 1200 25 L1200 70 L0 70Z" fill="#107B9D"/>
+        <path d="M0 48 C 220 25, 420 70, 640 48 S 1000 25, 1200 50 L1200 70 L0 70Z" fill="#C5E0C9"/>
+      </svg>
     </div>
 
     <div class="start-here">
