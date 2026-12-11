@@ -1,37 +1,41 @@
 <!DOCTYPE html>
+<!--
+  ═══════════════ HOW TO EDIT THIS PAGE ═══════════════
+  Text lives between tags:   <p>Edit these words.</p>
+  Links look like:           <a href="PASTE-URL-HERE">visible text</a>
+  Never edit inside < >  except to swap a URL in quotes.
+  Search this file for "EDIT:" to find every spot waiting for your input.
+  Notes like this one are invisible on the live site.
+  ═════════════════════════════════════════════════════
+-->
 
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Tehom: Foundations of Jewish Meditation — Jes Golden</title>
-<meta name="description" content="A six-week cohort introduction to Jewish meditation: what it is, where it comes from, and how to build a lasting practice. Six Tuesdays, February 2 to March 16, 2027, online.">
+<title>Jes Golden — philosopher &amp; Jewish meditation teacher</title>
+<meta name="description" content="We create knowledge with our bodies. I teach the craft. Jewish contemplative practice, embodied philosophy, speaking and workshops.">
+<meta property="og:title" content="Jes Golden — Philosopher &amp; Jewish Meditation Teacher">
+<meta property="og:description" content="We create knowledge with our bodies. I teach the craft. Jewish contemplative practice, embodied philosophy, speaking and workshops.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jesgolden.com/">
+<!-- EDIT: og:image — once you have a photo you like for link previews (the headshot works well),
+     upload it named "jes-preview.jpg" and uncomment the line below. Recommended size ~1200x630px. -->
+<!-- <meta property="og:image" content="https://jesgolden.com/jes-preview.jpg"> -->
 <link rel="stylesheet" href="styles.css">
 <style>
-  /* Pricing cards at the bottom of the page */
-  .tiers { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.25rem; margin-top: 1.5rem; }
-  .tier { border: 1px solid rgba(0,0,0,0.12); border-radius: 12px; padding: 1.6rem 1.4rem; display: flex; flex-direction: column; background: #fff; }
-  .tier.featured { border-width: 2px; }
-  .tier .price { font-size: 2.2rem; line-height: 1.1; margin: 0.4rem 0 0.8rem; }
-  .tier p { flex-grow: 1; }
-  .tier .btn { align-self: flex-start; margin-top: 1rem; }
-  .pricing-notes { margin-top: 1.5rem; }
-  .tehom-hero{position:relative;overflow:hidden;background:var(--dusk);color:#fff;padding-bottom:0}
-  .tehom-hero .hero-inner{position:relative;z-index:1}
-  .tehom-hero .eyebrow{color:var(--ice)}
-  .tehom-hero .he{position:absolute;right:0;top:-.5rem;font-family:var(--serif);font-size:clamp(3.5rem,10vw,8rem);line-height:1;color:var(--sage);direction:rtl}
-  .tehom-hero h1{max-width:none;color:#fff}
-  .tehom-hero h1 .big{display:block;font-style:italic;font-size:clamp(5rem,17vw,12rem);line-height:.9;letter-spacing:-.02em}
-  .tehom-hero h1 .sub{display:block;margin-top:1rem;font-size:clamp(1.5rem,3.4vw,2.4rem);line-height:1.2;color:var(--ice)}
-  .tehom-hero .lede{color:var(--ice)}
-  .tehom-hero .when{font-family:var(--sans);font-size:.95rem;color:var(--sage);margin-top:1rem;max-width:var(--measure)}
-  .tehom-hero .sticker{position:absolute;right:0;top:46%;width:170px;height:170px;border-radius:50%;background:var(--sage);color:var(--dusk);display:flex;align-items:center;justify-content:center;text-align:center;transform:rotate(-12deg);font-family:var(--sans);font-size:.75rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;line-height:1.4}
-  .tehom-hero .sticker b{display:block;font-family:var(--serif);font-size:2.6rem;font-style:italic;font-weight:400;letter-spacing:0;text-transform:none;line-height:1}
-  .tehom-hero .waves{display:block;width:calc(100% + 2 * clamp(1.25rem, 5vw, 4rem));margin-left:calc(-1 * clamp(1.25rem, 5vw, 4rem));height:clamp(90px,14vw,190px);margin-top:3rem}
-  @media (max-width:760px){.tehom-hero .sticker{display:none}.tehom-hero .he{position:static;display:block;text-align:left;margin-bottom:.5rem}}
-  .teacher-band{background:rgba(197,224,201,.45);padding-top:3rem;padding-bottom:3rem}
-  .teacher-band .commented{border-top:none;padding-top:0}
-  .register-band{background:var(--ice);padding-top:3.5rem;padding-bottom:3.5rem;border-top:1px solid var(--rule)}
+  .tehom-feature{position:relative;overflow:hidden;margin:2.4rem 0 0;padding:2.2rem 2.4rem 0;background:var(--dusk);color:var(--ice)}
+  .tehom-feature > .eyebrow{display:block;margin-bottom:.7rem;color:var(--sage)}
+  .tehom-feature .he{position:absolute;right:2.4rem;top:1.6rem;font-family:var(--serif);font-size:clamp(2.5rem,6vw,4.5rem);line-height:1;color:var(--sage);direction:rtl}
+  .tehom-feature h2{font-family:var(--serif);font-weight:400;font-size:clamp(1.6rem,3.2vw,2.2rem);line-height:1.2;color:#fff;margin-bottom:.7rem;max-width:30ch}
+  .tehom-feature h2 em{font-size:1.25em}
+  .tehom-feature p{font-size:1rem;max-width:var(--measure);color:var(--ice)}
+  .tehom-feature p strong{color:#fff}
+  .tehom-feature p + p{margin-top:.5rem}
+  .tehom-feature .tehom-actions{margin-top:1.3rem;display:flex;gap:1.5rem;align-items:center;flex-wrap:wrap}
+  .tehom-feature .tehom-actions a:not(.btn){font-family:var(--sans);font-size:var(--text-label);font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--sage)}
+  .tehom-feature .waves{display:block;width:calc(100% + 4.8rem);margin:1.8rem -2.4rem 0;height:70px}
+  @media (max-width:640px){.tehom-feature .he{position:static;display:block;margin-bottom:.6rem}}
 </style>
 </head>
 <body>
@@ -43,7 +47,7 @@
   <nav aria-label="Primary">
     <ul>
       <li><a href="practice.html">Meditation</a></li>
-      <li><a href="tehom.html" aria-current="page">Tehom</a></li>
+      <li><a href="tehom.html">Tehom</a></li>
       <li><a href="research.html">Research &amp; Writing</a></li>
       <li><a href="about.html">About</a></li>
       <li><a href="contact.html">Contact</a></li>
@@ -53,233 +57,108 @@
 
 <main>
 
-<section class="hero tehom-hero">
+<section class="hero">
   <div class="hero-inner">
-    <span class="eyebrow">A six-week course | Winter 2027 cohort</span>
-    <div class="he" lang="he" aria-hidden="true">תְּהוֹם</div>
-    <h1><span class="big">Tehom</span><span class="sub">Foundations of Jewish Meditation</span></h1>
-    <p class="lede">A six-week systematic introduction to Jewish meditation—what it is, where it comes from, how it relates to Buddhist and secular mindfulness practice, and how to build a practice that lasts.</p>
-    <p class="when">Six Tuesdays, February 2 to March 16, 2027 (no class February 16) | 7:00 to 8:30 PM ET / 4:00 to 5:30 PM PT on Zoom | Sliding scale, $270 to $540</p>
-    <p style="margin-top:1.6rem;"><a class="btn btn-sage" href="#register">Register Now</a></p>
-    <div class="sticker" aria-hidden="true"><div><b>Feb 2</b>starts<br>on Zoom</div></div>
+    <span class="eyebrow">Philosopher | Jewish meditation teacher | Researcher</span>
+    <div class="hero-split wide">
+      <div class="hero-text">
+        <h1>We create knowledge with our bodies. <em>I teach the theory and the practice.</em></h1>
+        <div class="lede">
+          <p>Gut feelings carry real information and real bias. Most of us were never taught how to tell the difference.</p>
+          <p>I'm Jes Golden, a philosopher, Jewish meditation teacher, and affiliated researcher with the <a href="https://www.possibleminds.org/">Center for Possible Minds</a> and Harvard Medical School/Mass General's <a href="https://meditation.mgh.harvard.edu/">Meditation Research Program</a>. My meditation teaching—grounded in Jewish wisdom, philosophy, and contemplative science—offers a method for attuning to and interpreting the emotions and information communicated through the body. My research explores embodied experience and contemplative phenomenology in Buddhist and Jewish meditation. Through my workshops, keynotes, writing, and teaching, I show people who live in their heads how to use the body to find the still, small voice that leads to greater authenticity, clarity, and discernment.</p>
+        </div>
+      </div>
+      <!-- EDIT: HEADSHOT — the src below points to a file named jes-headshot.jpg. Upload your
+           Shulie Seidler-Feller headshot to the repo with EXACTLY that name (case-sensitive),
+           or change the src to match whatever you named it. Until the filename matches, the
+           image won't appear. A portrait (vertical) crop sits best in this frame. -->
+      <figure class="hero-photo portrait-frame">
+        <img src="jes-headshot.jpg" alt="Jes Golden, philosopher and Jewish meditation teacher">
+      </figure>
+    </div>
+
+    <div class="tehom-feature">
+      <div class="he" lang="he" aria-hidden="true">תְּהוֹם</div>
+      <span class="eyebrow">Registration open | Winter 2027 cohort</span>
+      <h2><em>Tehom:</em> Foundations of Jewish Meditation</h2>
+      <p>A six-week course on what Jewish meditation is, where it comes from, and how to make it your own.</p>
+      <p><strong>Six Tuesdays, February 2 to March 16, 2027</strong> (no class February 16). 7:00 to 8:30 PM ET on Zoom. Sliding scale, $270 to $540.</p>
+      <p class="tehom-actions"><a class="btn btn-sage" href="tehom.html">Register now</a> <a href="tehom.html">Learn more &rarr;</a></p>
+      <svg class="waves" viewBox="0 0 1200 70" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 25 C 200 0, 400 50, 600 25 S 1000 0, 1200 25 L1200 70 L0 70Z" fill="#107B9D"/>
+        <path d="M0 48 C 220 25, 420 70, 640 48 S 1000 25, 1200 50 L1200 70 L0 70Z" fill="#C5E0C9"/>
+      </svg>
+    </div>
+
+    <div class="start-here">
+      <span class="eyebrow">Start here</span>
+      <ul>
+        <li><strong>Want to practice meditation or find community?</strong> Sits, classes, and retreats grounded in Jewish contemplative tradition. <a href="practice.html">Go to Practice &rarr;</a></li>
+        <li><strong>Booking a speaker or workshop?</strong> Keynotes and trainings on embodied knowledge for communities, campuses, and teams. <a href="speaking.html">Go to Speaking &rarr;</a></li>
+        <li><strong>Looking for meditation coaching?</strong> One-on-one guidance for your practice, grounded in Jewish contemplative tradition. <a href="practice.html#coaching">Go to Meditation Coaching &rarr;</a></li>
+        <li><strong>Here for the research?</strong> Dissertation, publications, and ongoing philosophical and scientific work. <a href="research.html">Go to Research &rarr;</a></li>
+      </ul>
+    </div>
+
+    <div class="routes">
+      <a class="route" href="practice.html">
+        <span class="eyebrow">Sits | Classes | Mentorship</span>
+        <h2>Practice &amp; Community</h2>
+        <p>Monthly sits, classes, retreats, and one-on-one work grounded in Jewish contemplative tradition.</p>
+        <span class="go">Enter →</span>
+      </a>
+      <a class="route" href="speaking.html">
+        <span class="eyebrow">Keynotes | Workshops | Series</span>
+        <h2>Speaking &amp; Workshops</h2>
+        <p>The theory and practice of embodied knowledge for communities, organizations, and teams.</p>
+        <span class="go">Enter →</span>
+      </a>
+      <a class="route" href="research.html">
+        <span class="eyebrow">Philosophy | Contemplative science</span>
+        <h2>Research</h2>
+        <p>Embodied epistemology, gut feelings, and the phenomenology of Jewish contemplative practice.</p>
+        <span class="go">Enter →</span>
+      </a>
+    </div>
   </div>
-  <svg class="waves" viewBox="0 0 1440 200" preserveAspectRatio="none" aria-hidden="true">
-    <path d="M0 60 C 240 0, 480 120, 720 60 S 1200 0, 1440 60 L1440 200 L0 200Z" fill="#107B9D"/>
-    <path d="M0 110 C 260 50, 460 170, 740 110 S 1180 50, 1440 120 L1440 200 L0 200Z" fill="#2a8fae"/>
-    <path d="M0 155 C 220 110, 500 200, 740 155 S 1200 110, 1440 160 L1440 200 L0 200Z" fill="#ffffff"/>
-  </svg>
 </section>
 
 <section class="section">
   <div class="section-inner">
     <div class="commented">
       <aside class="margin-note">
-        <span class="eyebrow">What is Tehom?</span>
+        <span class="eyebrow">Now &amp; upcoming</span>
+        Where to find me teaching, sitting, and learning.
       </aside>
       <div class="body-col">
-        <p>Tehom is the deep: the primordial waters of creation in the opening verses of Genesis. Tehom is a cohort-based program to gain the skills necessary to go beyond the surface level of Jewish meditation practice. <b>Tehom is part practice community and part systematic introduction to what Jewish meditation is and how to do it: we learn the foundations of this contemplative tradition while deepening our own consistent and ongoing practice in community.</b></p>
-        <p>Most people arrive at Jewish meditation either <b>from an interest or curiosity in Buddhist practice, or a Jewish life that they want to be more embodied and soulful.</b> Tehom is for both of these groups, as well as for <b>those who are just beginning to engage with Jewish practice</b> or those who have experienced Jewish meditation in one-off classes or on retreat and want to feel more at home in the practice, the philosophy, and the approach.</p>
-        <p>My own engagement with Judaism after a secular and assimilated upbringing began with Jewish meditation: before I knew the words, or when to sit or stand, I felt at home in the practice of attuning to the body, the breath, and awareness as expressions of divinity.</p>
-        <p>Jewish meditation has deep roots in Jewish text, prayer, and philosophy. As it is currently practiced, it builds on the writings, practices, and thoughts of various Kabbalistic and Hasidic thinkers: we orient to viewing Judaism as an inherently contemplative tradition, aimed at cultivating and sustaining awareness of divinity through action, ideas, and <i>kavannot</i> (intention).</p>
-        <p>Unlike Buddhism, which has an unbroken lineage, previous generations of Hasidic teachers were lost due to genocide and migration. The spread of Buddhism in the West has allowed recent generations of Jewish rabbis and contemplatives to begin to understand some of the states, stages, and contemplative development embedded in these texts. Teachers like Rabbi Dr. James Jacobson-Maisels, Founder &amp; Spiritual Director of Or HaLev, have called this <b>spiritual archaeology.</b> This class orients practitioners to this important part of our lineage. We will ground ourselves deeply in the foundational Hasidic ideas underlying contemporary approaches to Jewish meditation while exploring where Jewish contemplative practice overlaps with Buddhist and secular mindfulness and where it diverges.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section tint">
-  <div class="section-inner">
-    <div class="commented">
-      <aside class="margin-note">
-        <span class="eyebrow">Our first cohort</span>
-      </aside>
-      <div class="body-col">
-        <p>Tehom's first cohort, in fall 2026, filled with over twenty participants, including therapists, psychiatrists, lawyers, longtime meditators, and people brand new to Jewish practice. We explored texts on the legacy of Jewish meditation, the Hasidic idea that divinity is everywhere, and non-duality.</p>
-        <p>This winter's cohort features more time for practice and discussion, a growing library of recorded meditations to support you between sessions, and a WhatsApp group to share ongoing insights about practice.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="section-inner">
-    <div class="commented">
-      <aside class="margin-note">
-        <span class="eyebrow">Who is this for?</span>
-      </aside>
-      <div class="body-col">
-        <ul>
-          <li>You've done some meditation retreats or classes—Buddhist, Jewish, or otherwise—and you want to understand what's Jewish, or what could be Jewish, about your meditation practice.</li>
-          <li>You're looking for a community to learn and practice with, and support with the challenges that arise both within the practice and around sustaining the practice.</li>
-          <li>You already have a meditation practice and wish to deepen it and help it feel more connected to your Jewish spirituality; or, you've yearned to have a consistent daily meditation practice but have struggled to do so. You want to ground more deeply in a few core techniques and approaches.</li>
-          <li>You have any level of exposure to Hebrew, meditation, or Judaism—this is an all-levels course with core ideas translated, but will be especially helpful for practitioners who are somewhere between beginner and intermediate in their practice and understanding of Jewish meditation.</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section tint">
-  <div class="section-inner">
-    <div class="commented">
-      <aside class="margin-note">
-        <span class="eyebrow">What will the course explore?</span>
-      </aside>
-      <div class="body-col">
-        <p>Over six weeks, we move from the foundations of contemplative practice through Kabbalah and Hasidism. We apply teachings on <i>chesed</i> (lovingkindness) and non-duality to support the growth, structure, and arc of your home practice into a Jewish contemplative life. Each week pairs a carefully chosen text, read at home, with a practice.</p>
+        <h2>Current offerings &amp; ways to learn</h2>
         <div class="offerings">
           <div class="offering">
-            <span class="eyebrow">Week One</span>
-            <h3>What Jewish meditation is</h3>
-            <p>We discuss the landscape of Jewish contemplative practice and where it comes from, and explore the idea of “spiritual archaeology” underlying the practice we know as Jewish meditation. We practice with the Piaseczner Rebbe's instruction to “learn how to look” and build foundational practices of breath and bodily awareness.</p>
+            <span class="eyebrow">Six Tuesdays | Feb 2 to Mar 16, 2027 | Online</span>
+            <h3>Tehom: Foundations of Jewish Meditation</h3>
+            <p>A six-week course on the foundations of Jewish meditation: what it is and where it comes from. For people who want to understand the practice and make it their own. <a href="tehom.html">Learn more here.</a></p>
+            <span class="meta"><a href="tehom.html">Register Now</a></span>
           </div>
           <div class="offering">
-            <span class="eyebrow">Week Two</span>
-            <h3>Kabbalah's map: love and boundaries</h3>
-            <p>We learn to identify the <i>sefirot</i> as qualities of experience: in the body, in awareness, and in the world. We explore the Kabbalistic creation story of a world made of shattered light (<i>shevirat ha-kelim</i>, the breaking of the vessels). We focus on <i>chesed</i> (lovingkindness) and <i>gevurah</i> (strength, boundaries), and how they differ from Buddhist <i>metta</i> (lovingkindness).</p>
+            <span class="eyebrow">Retreat | Jan 10–17, 2027 | Brandeis-Bardin, CA</span>
+            <h3>Opening the Heart</h3>
+            <p>Or HaLev's West Coast silent Jewish meditation retreat with Rabbi Dr. James Jacobson-Maisels, Rabbi Dev Noily, Dr. Jes Golden, and Danielle Berrin.</p>
+            <span class="meta"><a href="https://www.orhalev.net/opening-the-heart-2027">Registration and more information</a></span>
           </div>
           <div class="offering">
-            <span class="eyebrow">Week Three</span>
-            <h3>Hasidism: meeting all that arises</h3>
-            <p>The Baal Shem Tov and his students taught that distracting thoughts and difficult feelings are fallen sparks meant to guide us, rather than enemies to be banished from practice. We learn the Hasidic practice of surrender, separation, and sweetening (<i>hachna'ah</i>, <i>havdalah</i>, <i>hamtakah</i>) for what we encounter in life and in practice.</p>
+            <span class="eyebrow">Monthly | Online</span>
+            <h3>Merhav Community Sit</h3>
+            <p>An open monthly sit for Jewish meditation starting Fall 2026: wordless melody (<i>niggunim</i>), a teaching grounded in Jewish wisdom, and 30 minutes of silence followed by sharing and Q&amp;A.</p>
+            <span class="meta"><a href="https://forms.gle/i96wyKDt4nHRYdLV6">Interest form</a></span>
           </div>
           <div class="offering">
-            <span class="eyebrow">Week Four</span>
-            <h3>Non-dual divinity</h3>
-            <p>Jewish contemplative practice engages with understandings of the Divine beyond a personal God: <i>Ein Sof</i> (the Infinite), <i>ayin</i> (divine nothingness), and the Hasidic teaching that divinity fills all things.</p>
-          </div>
-          <div class="offering">
-            <span class="eyebrow">Week Five</span>
-            <h3><i>Devekut</i>: cleaving to the Divine</h3>
-            <p>Our Hasidic sages practiced <i>devekut</i> in prayer and in daily life. We explore what it means to draw close to the Divine if everything is divine, and explore pathways to an “answer” through formal and informal awareness-based practices.</p>
-          </div>
-          <div class="offering">
-            <span class="eyebrow">Week Six</span>
-            <h3>A contemplative Jewish life</h3>
-            <p>We experiment with bringing practice into prayer, <i>mitzvot</i> (commandments), and everyday life. We gather what we've learned into a sustainable personal practice and talk about how to keep practicing and building a contemplative Jewish life after Tehom ends.</p>
-          </div>
-        </div>
-        <p style="margin-top:1rem; font-size:0.95rem;"><i>Weekly themes may shift depending on the needs of the group.</i></p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="section-inner">
-    <div class="commented">
-      <aside class="margin-note">
-        <span class="eyebrow">What you leave with</span>
-      </aside>
-      <div class="body-col">
-        <p>You leave with:</p>
-        <ul>
-          <li><strong>A formal practice</strong>: clear guidance on how to establish a consistent daily sit, and support for the challenges that come up along the way.</li>
-          <li><strong>Discernment</strong>: the ability to be with bodily sensations rather than to believe the story in every experience; the ability to look at old patterns and reactions with fresh awareness.</li>
-          <li><strong>Fluency</strong> in knowing and feeling what Jewish meditation is—its ideas, lineages, and practices.</li>
-          <li><strong><i>Devekut</i></strong> as foundational to Jewish mindfulness: the skills to return to awareness of divinity in everyday experience on and off the cushion.</li>
-          <li><strong>Integration</strong>: understanding the framework of Jewish contemplative practice as a way of life; carrying <i>chesed</i> (lovingkindness) &amp; <i>middot</i> (character trait) practice into everyday life.</li>
-          <li><strong>A community of practice</strong>: a learning and practice community that sustains and can kick off a long-term consistent practice.</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section tint">
-  <div class="section-inner">
-    <div class="commented">
-      <aside class="margin-note">
-        <span class="eyebrow">What a session looks like</span>
-      </aside>
-      <div class="body-col">
-        <p>Each Tuesday runs 90 minutes. We begin with a sit, followed by a teaching that frames the week's theme, a piece of text we sit with together, a guided practice, and spacious time to reflect on the practice and on how our practice at home is going. All sessions are recorded.</p>
-        <p><strong>Office hours.</strong> After every class, I stay on for office hours: time to ask questions about your practice, talk through what's coming up when you sit, or get help building a routine that works for your life.</p>
-        <p><strong>A library of guided meditations.</strong> You'll have access to a growing library of recorded guided meditations, including the practices from each class, so you can keep practicing between sessions and after the course ends.</p>
-        <p><strong>Community.</strong> Tehom is a cohort, not a lecture series. You'll practice and learn alongside a small community through a WhatsApp group between sessions and the option to be paired with a <i>chevruta</i> (learning partner) for deeper study and accountability around a regular practice.</p>
-        <p>For a longer individual deep-dive, participants can schedule a meditation coaching call at a 20% discount.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="section-inner">
-    <div class="commented">
-      <aside class="margin-note">
-        <span class="eyebrow">From practitioners</span>
-      </aside>
-      <div class="body-col">
-        <div class="testimonials">
-          <div class="testimonial">
-            <blockquote>"Jes holds a steady and compassionate presence as a facilitator that makes whatever I'm going through—whether physical discomfort or difficult mental patterns—feel more workable. With their grounded and wise guidance, transformation feels possible and gentle."</blockquote>
-            <cite>Kohenet Riv S, Cultural Organizer</cite>
-          </div>
-          <div class="testimonial">
-            <blockquote>"The retreat awakened parts of me that needed tending to and has strengthened my connection to my self in a beautiful way. The retreat was the most spiritual experience I have ever had and showed me that Hashem is everywhere if we open our eyes to seeing the divine in daily life."</blockquote>
-            <cite>Participant, IJS Young Adult Retreat, 2026</cite>
-          </div>
-          <div class="testimonial">
-            <blockquote>"I have learned to simultaneously thank my mind for doing its job beautifully, while also questioning its validity. Just because I thought it doesn’t make it true. If we can release the story behind the sensation or release our grip on the thought itself, then we can simply be with the present moment."</blockquote>
-            <cite><a href="https://www.meirahealing.com/blog-3-1/who-am-i-really">Dr. Marisa Kassimir, ND, Meira Healing</a></cite>
-          </div>
-          <div class="testimonial">
-            <blockquote>"Jes was heart and body, holding us in space and sprinkling in a wealth of wisdom."</blockquote>
-            <cite>Participant, IJS Young Adult Retreat, 2024</cite>
+            <span class="eyebrow">IJS | Monthly | Online</span>
+            <h3>Segula: A LGBTQ+ Monthly Mindfulness Sit</h3>
+            <p>An affinity sit by and for LGBTQ+ Jews with the Institute for Jewish Spirituality, hosted by Jes, with rotating guest teachers each month.</p>
+            <span class="meta"><a href="https://www.jewishspirituality.org/get-started/free-resources-from-ijs/lgbtq-monthly-mindfulness-sits/">Sign up</a></span>
           </div>
         </div>
       </div>
-    </div>
-  </div>
-</section>
-
-<section class="section teacher-band">
-  <div class="section-inner">
-    <div class="commented">
-      <aside class="margin-note">
-        <figure class="portrait-frame">
-          <img class="portrait" src="jes-headshot.jpg" alt="Jes Golden">
-        </figure>
-      </aside>
-      <div class="body-col">
-        <h2>About the teacher</h2>
-        <p>Jes Golden, PhD is a philosopher and Jewish meditation teacher. They hold a PhD in Philosophy and explore questions about the nature of bodily awareness, contemplative practice, and knowledge. They teach with the Institute for Jewish Spirituality, Or HaLev, and RUACH and hold a research affiliation with the Meditation Research Program at Harvard Medical School / Mass General.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section register-band" id="register">
-  <div class="section-inner">
-    <span class="eyebrow">Register</span>
-    <h2>Join the Winter 2027 Cohort</h2>
-    <p><strong>Six Tuesdays, February 2 to March 16, 2027</strong> (no class February 16), 7:00 to 8:30 PM ET / 4:00 to 5:30 PM PT, on Zoom. All sessions are recorded.</p>
-    <p>Choose the rate that fits your means.</p>
-
-    <div class="tiers">
-      <div class="tier">
-        <span class="eyebrow">Stream</span>
-        <div class="price">$270</div>
-        <p>The Stream rate is offered if the full cost isn't possible right now.</p>
-        <a class="btn" href="https://buy.stripe.com/9B6cN4eI09JJ2bS5fj7kc01">Register at $270</a>
-      </div>
-      <div class="tier featured">
-        <span class="eyebrow">River</span>
-        <div class="price">$360</div>
-        <p>The River rate reflects the true cost of the course.</p>
-        <a class="btn" href="https://buy.stripe.com/6oUaEWdDWaNN3fWcHL7kc03">Register at $360</a>
-      </div>
-      <div class="tier">
-        <span class="eyebrow">Wellspring</span>
-        <div class="price">$540</div>
-        <p>The Wellspring rate directly supports scholarship spots.</p>
-        <a class="btn" href="https://buy.stripe.com/5kQ9AS57q4pp3fW7nr7kc04">Register at $540</a>
-      </div>
-    </div>
-
-    <div class="pricing-notes">
-      <p><strong>Need-based scholarships</strong> are available for a limited number of spots. Email me at <a href="mailto:jes@jesgolden.com">jes@jesgolden.com</a> for scholarship rates.</p>
-      <p><strong>Registration closes January 29</strong>, or when the cohort is full.</p>
     </div>
   </div>
 </section>
@@ -287,22 +166,30 @@
 </main>
 
 <footer class="footer">
+  <!-- Newsletter signup — sends the signup to Mailchimp in the background and shows
+       Mailchimp's real answer: a success message, or the actual error if something fails.
+       Two invisible honeypots guard against bots; double opt-in is ON in Mailchimp.
+       IMPORTANT: reCAPTCHA must be OFF in Mailchimp (Audience > Settings > Audience name
+       and defaults) or signups will be blocked.
+       This whole <footer> block is identical on every page — paste it into each one. -->
   <div class="footer-top" id="newsletter">
     <h2 class="footer-signup-title">Get updates on opportunities to practice &amp; reflections on the body &amp; ways of knowing</h2>
-    <form class="signup-form" id="newsletter-form" action="https://jesheppler.us21.list-manage.com/subscribe/post?u=e505378b7c51a355b4636ad74&amp;id=9735d9837b&amp;f_id=005ba4e6f0" method="post" target="mc-hidden-frame">
+    <form class="signup-form" id="newsletter-form" action="https://jesheppler.us21.list-manage.com/subscribe/post?u=e505378b7c51a355b4636ad74&amp;id=9735d9837b&amp;f_id=005ba4e6f0" method="post">
       <input type="text" name="FNAME" placeholder="First name" aria-label="First name" autocomplete="given-name">
       <input type="text" name="LNAME" placeholder="Last name" aria-label="Last name" autocomplete="family-name">
       <input type="email" name="EMAIL" placeholder="Email address" aria-label="Email address" autocomplete="email" required>
       <button class="btn btn-sage" type="submit">Subscribe</button>
+      <!-- Mailchimp bot detection — do not remove -->
       <div aria-hidden="true" style="position: absolute; left: -5000px;">
         <input type="text" name="b_e505378b7c51a355b4636ad74_9735d9837b" tabindex="-1" value="">
       </div>
+      <!-- Second honeypot — real people never fill this in; bots do -->
       <div aria-hidden="true" style="position: absolute; left: -5000px;">
         <input type="text" name="contact_url" tabindex="-1" autocomplete="off" value="">
       </div>
     </form>
-    <p id="newsletter-thanks" class="signup-thanks" style="display:none;">Thank you—please check your inbox and click the confirmation link to finish subscribing.</p>
-    <iframe name="mc-hidden-frame" style="display:none;" title="hidden"></iframe>
+    <!-- Shows Mailchimp's real response: success or the actual error -->
+    <p id="newsletter-msg" class="signup-thanks" role="status" aria-live="polite" style="display:none;"></p>
   </div>
   <div class="footer-inner">
     <div class="wordmark">jes <span class="surname">golden</span></div>
@@ -319,15 +206,50 @@
     <p class="fine">© 2026 Jes Golden | Somerville, MA | <a href="https://www.instagram.com/jes.golden">Instagram</a> | <a href="contact.html">Contact</a> | <a href="privacy.html">Privacy</a> | <a href="terms.html">Terms</a></p>
   </div>
   <script>
-    document.getElementById('newsletter-form').addEventListener('submit', function(e) {
-      var form = this;
-      var trap = form.querySelector('[name="contact_url"]');
-      if (trap && trap.value !== '') { e.preventDefault(); return; }
-      setTimeout(function() {
-        form.style.display = 'none';
-        document.getElementById('newsletter-thanks').style.display = 'block';
-      }, 400);
+  (function() {
+    var form = document.getElementById('newsletter-form');
+    var msg = document.getElementById('newsletter-msg');
+    var btn = form.querySelector('button[type="submit"]');
+
+    function show(text) { msg.textContent = text; msg.style.display = 'block'; }
+
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      if (form.querySelector('[name="contact_url"]').value !== '') return;
+
+      var params = [];
+      form.querySelectorAll('input[name]').forEach(function(input) {
+        if (input.name === 'contact_url') return;
+        params.push(encodeURIComponent(input.name) + '=' + encodeURIComponent(input.value));
+      });
+
+      var cb = 'mcCallback' + Date.now();
+      var script = document.createElement('script');
+
+      window[cb] = function(data) {
+        delete window[cb];
+        script.remove();
+        btn.disabled = false;
+        if (data.result === 'success') {
+          form.style.display = 'none';
+          show('Thank you—please check your inbox and click the confirmation link to finish subscribing.');
+        } else {
+          var text = (data.msg || '').replace(/^\d+ - /, '').replace(/<[^>]*>/g, '');
+          if (/already subscribed/i.test(text)) text = "You're already on the list—thank you!";
+          show(text || 'Something went wrong. Please try again, or reach me through the contact page.');
+        }
+      };
+
+      script.onerror = function() {
+        btn.disabled = false;
+        show('Couldn’t reach the signup service. Please try again, or reach me through the contact page.');
+      };
+
+      btn.disabled = true;
+      script.src = form.action.replace('/post?', '/post-json?') + '&' + params.join('&') + '&c=' + cb;
+      document.body.appendChild(script);
     });
+  })();
   </script>
 </footer>
 
