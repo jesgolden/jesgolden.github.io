@@ -31,6 +31,14 @@
   .photo-wide{margin:1.8rem 0 0}
   .photo-credit{margin-top:.35rem;font-family:var(--sans);font-size:.72rem;color:#6b7280}
   @media (max-width:640px){.photo-right{float:none;width:100%;margin:0 0 1rem}}
+  .hero-split{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:2.5rem;align-items:center}
+  .hero-photo{margin:0}
+  .hero-photo img{width:100%;height:auto;display:block;border-radius:4px}
+  @media (max-width:760px){.hero-split{grid-template-columns:1fr;gap:1.5rem}}
+  .quote-band{background:var(--dusk,#374059);padding-top:3.5rem;padding-bottom:3.5rem}
+  .quote-band blockquote{margin:0 auto;max-width:52rem;font-family:var(--serif,'Cardo',serif);font-style:italic;font-size:clamp(1.3rem,2.4vw,1.75rem);line-height:1.45;color:#fff;text-align:center}
+  .quote-band blockquote i{font-style:normal}
+  .quote-band cite{display:block;margin-top:1.2rem;text-align:center;font-family:var(--sans);font-style:normal;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--sage,#C5E0C9)}
 </style>
 </head>
 <body>
@@ -54,13 +62,26 @@
 <main>
 
 <section class="hero">
-  <div class="hero-inner">
+  <div class="hero-inner hero-split">
+    <div class="hero-text">
     <span class="eyebrow">Ongoing practice community | Founding members join by January 20</span>
     <h1>Merhav</h1>
     <p class="lede">An ongoing Jewish meditation practice community with Jes Golden</p>
     <p style="margin-top:.6rem;">For people who&rsquo;ve practiced with me on retreat (3+ days) or in a multi-week class. Practiced with me another way? <a href="contact.html">Email me</a> and we&rsquo;ll talk.</p>
     <p class="lede" style="font-size:1rem;color:var(--dusk);">Weekly on Zoom | First gathering February 4, 2027 | $54 a month, supporter rate $72</p>
     <p style="margin-top:1.6rem;"><a class="btn" href="#join">Join Merhav</a></p>
+    </div>
+    <figure class="hero-photo">
+      <img src="tehom-shofar-detail.jpeg" alt="A shofar resting on a printed cloth with flowers">
+      <figcaption class="photo-credit">Shared with permission from IJS. Photo by David Kabinsky.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section quote-band">
+  <div class="section-inner">
+    <blockquote>&ldquo;Jes has a true gift for this work, a beautiful demeanor that conveys calm, wisdom, connection and joy and brings that to the room&hellip; This deepened my knowledge and my <i>devekut</i>, my adhesion with the teachings and wisdom and the divine.&rdquo;</blockquote>
+    <cite>Or HaLev Teivah participant</cite>
   </div>
 </section>
 
@@ -69,6 +90,7 @@
     <div class="commented">
       <aside class="margin-note"><span class="eyebrow">Why Merhav</span></aside>
       <div class="body-col">
+        <p><i>Merhav</i> (מֶרְחָב) means a wide, open space. It comes from Psalm 118:5: &ldquo;From the narrow place I called out to Yah; Yah answered me with expansiveness (<i>merhav</i>).&rdquo; (Not the band <a href="http://merchavmusic.com/">Merchav</a>, but go give them a listen.)</p>
         <p>Earlier on my path I often wondered about how to keep practicing after classes and retreats: how to continue the practice but also have access to personalized support around developing my practice with skill. I sometimes spent months stuck on a part of practice that wasn't going well, and having a space to ask questions would have helped tremendously. I had an overflowing toolbox, but didn't know the right tools to use or where.</p>
         <p>Merhav is a space to keep practicing, with guidance for building a foundational practice, skill-building, and group coaching where your questions can get answered. We follow one path with <i>devekut</i>, cleaving to the Divine, as a frame: the sense that everything that arises in practice arises within the Divine (or Nature, or the Universe). We build our practice in a Jewish contemplative frame, with forms and skillful means from Buddhism that allow us to illuminate our tradition&rsquo;s practices.</p>
         <p>We meet weekly to learn, sit, and be nourished by a community that supports us in bringing Jewish contemplative life into our daily lives.</p>
@@ -128,10 +150,6 @@
           <li>20% off 1:1 coaching and 15% off my independent courses and retreats (offerings run directly through me, not through partner organizations).</li>
         </ul>
         <p style="font-size:.9rem;">Sessions are recorded and transcribed for members' use. Recaps cover the teaching and practice, never what members share.</p>
-        <figure class="photo-wide">
-          <img src="tehom-shofar-detail.jpg" alt="A shofar resting on a printed cloth with flowers">
-          <figcaption class="photo-credit">Shared with permission from IJS. Photo by David Kabinsky.</figcaption>
-        </figure>
       </div>
     </div>
   </div>
@@ -148,27 +166,7 @@
   </div>
 </section>
 
-<section class="section">
-  <div class="section-inner">
-    <div class="commented">
-      <aside class="margin-note"><span class="eyebrow">From students</span></aside>
-      <div class="body-col">
-        <div class="testimonials">
-          <div class="testimonial">
-            <blockquote>"This deepened my knowledge and my devekut, my adhesion with the teachings and wisdom and the divine."</blockquote>
-            <cite>Or HaLev Teivah participant</cite>
-          </div>
-          <div class="testimonial">
-            <blockquote>"Jes has a true gift for this work, a beautiful demeanor that conveys calm, wisdom, connection and joy and brings that to the room."</blockquote>
-            <cite>J.A., Or HaLev Teivah participant</cite>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section tint" id="join">
+<section class="section" id="join">
   <div class="section-inner">
     <div class="commented">
       <aside class="margin-note"><span class="eyebrow">Pricing</span></aside>
@@ -184,7 +182,7 @@
   </div>
 </section>
 
-<section class="section">
+<section class="section tint">
   <div class="section-inner">
     <div class="commented">
       <aside class="margin-note"><span class="eyebrow">Questions</span></aside>
