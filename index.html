@@ -1,13 +1,4 @@
 <!DOCTYPE html>
-<!--
-  ═══════════════ HOW TO EDIT THIS PAGE ═══════════════
-  Text lives between tags:   <p>Edit these words.</p>
-  Links look like:           <a href="PASTE-URL-HERE">visible text</a>
-  Never edit inside < >  except to swap a URL in quotes.
-  Search this file for "EDIT:" to find every spot waiting for your input.
-  Notes like this one are invisible on the live site.
-  ═════════════════════════════════════════════════════
--->
 
 <html lang="en">
 <head>
@@ -19,11 +10,14 @@
 <meta property="og:description" content="We create knowledge with our bodies. I teach the craft. Jewish contemplative practice, embodied philosophy, speaking and workshops.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://jesgolden.com/">
-<!-- EDIT: og:image — once you have a photo you like for link previews (the headshot works well),
-     upload it named "jes-preview.jpg" and uncomment the line below. Recommended size ~1200x630px. -->
-<!-- <meta property="og:image" content="https://jesgolden.com/jes-preview.jpg"> -->
 <link rel="stylesheet" href="styles.css">
 <style>
+  .skip-link{position:absolute;left:-9999px;top:0;z-index:100;padding:.7rem 1rem;background:#fff;color:#374059;font-family:var(--sans,'Arimo',sans-serif);font-weight:700}
+  .skip-link:focus{left:1rem;top:1rem}
+  a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+  input:focus-visible{outline-color:#107B9D}
+  .margin-note h2.eyebrow{margin:0;max-width:none;line-height:inherit}
+
   .tehom-feature{position:relative;overflow:hidden;margin:2.4rem 0 0;padding:2.2rem 2.4rem 0;background:var(--dusk);color:var(--ice)}
   .tehom-feature > .eyebrow{display:block;margin-bottom:.7rem;color:var(--sage)}
   .tehom-feature .he{position:absolute;right:2.4rem;top:1.6rem;font-family:var(--serif);font-size:clamp(2.5rem,6vw,4.5rem);line-height:1;color:var(--sage);direction:rtl}
@@ -38,9 +32,14 @@
   @media (max-width:640px){.tehom-feature .he{position:static;display:block;margin-bottom:.6rem}}
   .start-here{background:none;border:none;border-top:1px solid var(--rule);padding:1.6rem 0 0;margin:3rem 0 2.5rem}
     .photo-credit{margin-top:.4rem;font-family:var(--sans);font-size:.75rem;letter-spacing:.04em;color:var(--muted, #6b7280);text-align:right}
+  .quote-band{background:var(--dusk,#374059);padding-top:3.5rem;padding-bottom:3.5rem}
+  .quote-band blockquote{margin:0 auto;max-width:52rem;font-family:var(--serif,'Cardo',serif);font-style:italic;font-size:clamp(1.3rem,2.4vw,1.75rem);line-height:1.45;color:#fff;text-align:center}
+  .quote-band blockquote i{font-style:normal}
+  .quote-band cite{display:block;margin-top:1.2rem;text-align:center;font-style:normal;font-size:.95rem;color:var(--sage,#C5E0C9)}
 </style>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 
 <div class="announce"><a href="#newsletter">Get updates on classes, retreats &amp; writing | <span class="go">Subscribe &rarr;</span></a></div>
 
@@ -57,7 +56,7 @@
   </nav>
 </header>
 
-<main>
+<main id="main">
 
 <section class="hero">
   <div class="hero-inner">
@@ -70,10 +69,6 @@
           <p>I'm Jes Golden, a philosopher, Jewish meditation teacher, and affiliated researcher with the <a href="https://www.possibleminds.org/">Center for Possible Minds</a> and Harvard Medical School/Mass General's <a href="https://meditation.mgh.harvard.edu/">Meditation Research Program</a>. My meditation teaching—grounded in Jewish wisdom, philosophy, and contemplative science—offers a method for attuning to and interpreting the emotions and information communicated through the body. My research explores embodied experience and contemplative phenomenology in Buddhist and Jewish meditation. Through my workshops, keynotes, writing, and teaching, I show people who live in their heads how to use the body to find the still, small voice that leads to greater authenticity, clarity, and discernment.</p>
         </div>
       </div>
-      <!-- EDIT: HEADSHOT — the src below points to a file named jes-headshot.jpg. Upload your
-           Shulie Seidler-Feller headshot to the repo with EXACTLY that name (case-sensitive),
-           or change the src to match whatever you named it. Until the filename matches, the
-           image won't appear. A portrait (vertical) crop sits best in this frame. -->
             <figure class="hero-photo portrait-frame">
         <img src="jes-headshot.jpg" alt="Jes Golden, philosopher and Jewish meditation teacher">
         <figcaption class="photo-credit">Photo: Shulie Seidler-Feller</figcaption>
@@ -105,6 +100,13 @@
     </div>
 
       </div>
+</section>
+
+<section class="section quote-band">
+  <div class="section-inner">
+    <blockquote>&ldquo;Jes has a true gift for this work, a beautiful demeanor that conveys calm, wisdom, connection and joy and brings that to the room&hellip; This deepened my knowledge and my <i>devekut</i>, my adhesion with the teachings and wisdom and the divine.&rdquo;</blockquote>
+    <cite>Or HaLev Teivah participant</cite>
+  </div>
 </section>
 
 <section class="section">
@@ -150,12 +152,6 @@
 </main>
 
 <footer class="footer">
-  <!-- Newsletter signup — sends the signup to Mailchimp in the background and shows
-       Mailchimp's real answer: a success message, or the actual error if something fails.
-       Two invisible honeypots guard against bots; double opt-in is ON in Mailchimp.
-       IMPORTANT: reCAPTCHA must be OFF in Mailchimp (Audience > Settings > Audience name
-       and defaults) or signups will be blocked.
-       This whole <footer> block is identical on every page — paste it into each one. -->
   <div class="footer-top" id="newsletter">
     <h2 class="footer-signup-title">Get updates on opportunities to practice &amp; reflections on the body &amp; ways of knowing</h2>
     <form class="signup-form" id="newsletter-form" action="https://jesheppler.us21.list-manage.com/subscribe/post?u=e505378b7c51a355b4636ad74&amp;id=9735d9837b&amp;f_id=005ba4e6f0" method="post">
@@ -163,16 +159,13 @@
       <input type="text" name="LNAME" placeholder="Last name" aria-label="Last name" autocomplete="family-name">
       <input type="email" name="EMAIL" placeholder="Email address" aria-label="Email address" autocomplete="email" required>
       <button class="btn btn-sage" type="submit">Subscribe</button>
-      <!-- Mailchimp bot detection — do not remove -->
       <div aria-hidden="true" style="position: absolute; left: -5000px;">
         <input type="text" name="b_e505378b7c51a355b4636ad74_9735d9837b" tabindex="-1" value="">
       </div>
-      <!-- Second honeypot — real people never fill this in; bots do -->
       <div aria-hidden="true" style="position: absolute; left: -5000px;">
         <input type="text" name="contact_url" tabindex="-1" autocomplete="off" value="">
       </div>
     </form>
-    <!-- Shows Mailchimp's real response: success or the actual error -->
     <p id="newsletter-msg" class="signup-thanks" role="status" aria-live="polite" style="display:none;"></p>
   </div>
   <div class="footer-inner">
@@ -187,7 +180,7 @@
         <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
-    <p class="fine">© 2026 Jes Golden | Somerville, MA | <a href="https://www.instagram.com/jes.golden">Instagram</a> | <a href="contact.html">Contact</a> | <a href="privacy.html">Privacy</a> | <a href="terms.html">Terms</a></p>
+    <p class="fine">© 2026 Jes Golden | Somerville, MA | <a href="https://www.instagram.com/jes.golden">Instagram</a> | <a href="contact.html">Contact</a> | <a href="privacy.html">Privacy</a> | <a href="terms.html">Terms</a> | <a href="accessibility.html">Accessibility</a></p>
   </div>
   <script>
   (function() {
