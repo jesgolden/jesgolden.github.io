@@ -8,6 +8,12 @@
 <meta name="description" content="A six-week cohort introduction to Jewish meditation: what it is, where it comes from, and how to build a lasting practice. Six Tuesdays, February 2 to March 16, 2027, online.">
 <link rel="stylesheet" href="styles.css">
 <style>
+  .skip-link{position:absolute;left:-9999px;top:0;z-index:100;padding:.7rem 1rem;background:#fff;color:#374059;font-family:var(--sans,'Arimo',sans-serif);font-weight:700}
+  .skip-link:focus{left:1rem;top:1rem}
+  a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+  input:focus-visible{outline-color:#107B9D}
+  .margin-note h2.eyebrow{margin:0;max-width:none;line-height:inherit}
+
   /* Pricing cards at the bottom of the page */
   .tiers { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.25rem; margin-top: 1.5rem; }
   .tier { border: 1px solid rgba(0,0,0,0.12); border-radius: 12px; padding: 1.6rem 1.4rem; display: flex; flex-direction: column; background: #fff; }
@@ -38,9 +44,19 @@
   .quote-band blockquote{margin:0 auto;max-width:52rem;font-family:var(--serif,'Cardo',serif);font-style:italic;font-size:clamp(1.3rem,2.4vw,1.75rem);line-height:1.45;color:#fff;text-align:center}
   .quote-band blockquote i{font-style:normal}
   .quote-band cite{display:block;margin-top:1.2rem;text-align:center;font-style:normal;font-size:.95rem;color:var(--sage,#C5E0C9)}
+  .pull{margin:1.6rem 0 0;padding-left:1.2rem;border-left:3px solid var(--sage,#C5E0C9)}
+  .pull blockquote{margin:0;font-family:var(--serif,'Cardo',serif);font-style:italic;font-size:1.12rem;line-height:1.5}
+  .pull cite{display:block;margin-top:.5rem;font-style:normal;font-size:.9rem;color:#6b7280}
+  .teacher-band .pull{border-left-color:var(--sage,#C5E0C9)}
+  .teacher-band .pull blockquote{color:#fff}
+  .teacher-band .pull cite{color:var(--sage,#C5E0C9)}
+  .words{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.5rem;margin:2rem 0 .5rem}
+  .words blockquote{margin:0;font-family:var(--serif,'Cardo',serif);font-style:italic;font-size:clamp(1.3rem,2.4vw,1.7rem);line-height:1.3}
+  .words cite{display:block;margin-top:.4rem;font-style:normal;font-size:.9rem;color:#6b7280}
 </style>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 
 <div class="announce"><a href="#newsletter">Get updates on classes, retreats &amp; writing | <span class="go">Subscribe &rarr;</span></a></div>
 
@@ -57,7 +73,7 @@
   </nav>
 </header>
 
-<main>
+<main id="main">
 
 <section class="hero tehom-hero">
   <div class="hero-inner">
@@ -80,7 +96,7 @@
   <div class="section-inner">
     <div class="commented">
       <aside class="margin-note">
-        <span class="eyebrow">What is Tehom?</span>
+        <h2 class="eyebrow">What is Tehom?</h2>
       </aside>
       <div class="body-col">
         <p>Tehom is the deep: the primordial waters of creation in the opening verses of Genesis. Tehom is a cohort-based program to gain the skills necessary to go beyond the surface level of Jewish meditation practice. <b>Tehom is part practice community and part systematic introduction to what Jewish meditation is and how to do it: we learn the foundations of this contemplative tradition while deepening our own consistent and ongoing practice in community.</b></p>
@@ -95,8 +111,8 @@
 
 <section class="section quote-band">
   <div class="section-inner">
-    <blockquote>&ldquo;Jes has a true gift for this work, a beautiful demeanor that conveys calm, wisdom, connection and joy and brings that to the room&hellip; This deepened my knowledge and my <i>devekut</i>, my adhesion with the teachings and wisdom and the divine.&rdquo;</blockquote>
-    <cite>Or HaLev Teivah participant</cite>
+    <blockquote>&ldquo;Before I took this offering, I was feeling quite disconnected from being Jewish at all. It felt like a coming home to be in a place where my Buddhist practice and Jewish practice were intertwined.&rdquo;</blockquote>
+    <cite>Jen M, Tehom participant, Concord, MA</cite>
   </div>
 </section>
 
@@ -104,7 +120,7 @@
   <div class="section-inner">
     <div class="commented">
       <aside class="margin-note">
-        <span class="eyebrow">Our first cohort</span>
+        <h2 class="eyebrow">Our first cohort</h2>
       </aside>
       <div class="body-col">
         <p>Tehom's first cohort, in fall 2026, filled with over twenty participants, including therapists, psychiatrists, lawyers, longtime meditators, and people brand new to Jewish practice. We explored texts on the legacy of Jewish meditation, the Hasidic idea that divinity is everywhere, and non-duality.</p>
@@ -118,7 +134,7 @@
   <div class="section-inner">
     <div class="commented">
       <aside class="margin-note">
-        <span class="eyebrow">Who is this for?</span>
+        <h2 class="eyebrow">Who is this for?</h2>
       </aside>
       <div class="body-col">
         <ul>
@@ -136,7 +152,7 @@
   <div class="section-inner">
     <div class="commented">
       <aside class="margin-note">
-        <span class="eyebrow">What will the course explore?</span>
+        <h2 class="eyebrow">What will the course explore?</h2>
       </aside>
       <div class="body-col">
         <p>Over six weeks, we move from the foundations of contemplative practice through Kabbalah and Hasidism. We apply teachings on <i>chesed</i> (lovingkindness) and non-duality to support the growth, structure, and arc of your home practice into a Jewish contemplative life. Each week pairs a carefully chosen text, read at home, with a practice.</p>
@@ -182,7 +198,7 @@
   <div class="section-inner">
     <div class="commented">
       <aside class="margin-note">
-        <span class="eyebrow">What you leave with</span>
+        <h2 class="eyebrow">What you leave with</h2>
       </aside>
       <div class="body-col">
         <p>You leave with:</p>
@@ -194,6 +210,10 @@
           <li><strong>Integration</strong>: understanding the framework of Jewish contemplative practice as a way of life; carrying <i>chesed</i> (lovingkindness) &amp; <i>middot</i> (character trait) practice into everyday life.</li>
           <li><strong>A community of practice</strong>: a learning and practice community that sustains and can kick off a long-term consistent practice.</li>
         </ul>
+        <figure class="pull">
+          <blockquote>&ldquo;Before the class I had an interest in Jewish meditation&hellip; after this class I feel empowered to apply Jewish meditation in daily life&hellip;&rdquo;</blockquote>
+          <figcaption><cite>Tehom participant</cite></figcaption>
+        </figure>
       </div>
     </div>
   </div>
@@ -203,7 +223,7 @@
   <div class="section-inner">
     <div class="commented">
       <aside class="margin-note">
-        <span class="eyebrow">What a session looks like</span>
+        <h2 class="eyebrow">What a session looks like</h2>
       </aside>
       <div class="body-col">
         <p>Each Tuesday runs 90 minutes. We begin with a sit, followed by a teaching that frames the week's theme, a piece of text we sit with together, a guided practice, and spacious time to reflect on the practice and on how our practice at home is going. All sessions are recorded.</p>
@@ -211,6 +231,14 @@
         <p><strong>A library of guided meditations.</strong> You'll have access to a growing library of recorded guided meditations, including the practices from each class, so you can keep practicing between sessions and after the course ends.</p>
         <p><strong>Community.</strong> Tehom is a cohort where you'll practice and learn alongside a small community through a WhatsApp group between sessions and the option to be paired with a <i>chevruta</i> (learning partner) for deeper study and accountability around a regular practice.</p>
         <p>For a longer individual deep-dive, participants can schedule a meditation coaching call at a 20% discount.</p>
+        <figure class="pull">
+          <blockquote>&ldquo;Each class balanced text study, applied guidance and group discussion&hellip;&rdquo;</blockquote>
+          <figcaption><cite>Tehom participant</cite></figcaption>
+        </figure>
+        <figure class="pull">
+          <blockquote>&ldquo;I absolutely loved the incredible depth of information that was given. The additional readings were fabulous&hellip;&rdquo;</blockquote>
+          <figcaption><cite>Tehom participant</cite></figcaption>
+        </figure>
       </div>
     </div>
   </div>
@@ -220,7 +248,7 @@
   <div class="section-inner">
     <div class="commented">
       <aside class="margin-note">
-        <span class="eyebrow">From practitioners</span>
+        <h2 class="eyebrow">From practitioners</h2>
       </aside>
       <div class="body-col">
         <figure style="margin:0 0 2rem;">
@@ -229,20 +257,20 @@
         </figure>
         <div class="testimonials">
           <div class="testimonial">
-            <blockquote>"Jes holds a steady and compassionate presence as a facilitator that makes whatever I'm going through—whether physical discomfort or difficult mental patterns—feel more workable. With their grounded and wise guidance, transformation feels possible and gentle."</blockquote>
-            <cite>Kohenet Riv S, Cultural Organizer</cite>
+            <blockquote>&ldquo;I really appreciated the breadth of topics covered and how there was a balance of theory and practicality&hellip; Most importantly, I really loved [Jes's] style of teaching, which feels curious, joyful, and passionate.&rdquo;</blockquote>
+            <cite>Tehom participant</cite>
           </div>
           <div class="testimonial">
-            <blockquote>"This was delightfully perfect, a glimpse of the divine that felt like a wonderful spark I fell into at just the right time."</blockquote>
+            <blockquote>&ldquo;The content overview of how Jewish meditation has developed and become distinct from Buddhist meditation.&rdquo;</blockquote>
+            <cite>Tehom participant</cite>
+          </div>
+          <div class="testimonial">
+            <blockquote>&ldquo;Jes has a true gift for this work, a beautiful demeanor that conveys calm, wisdom, connection and joy and brings that to the room&hellip; This deepened my knowledge and my <i>devekut</i>, my adhesion with the teachings and wisdom and the divine.&rdquo;</blockquote>
             <cite>Or HaLev Teivah participant</cite>
           </div>
           <div class="testimonial">
-            <blockquote>"The retreat awakened parts of me that needed tending to and has strengthened my connection to my self in a beautiful way. The retreat was the most spiritual experience I have ever had and showed me that Hashem is everywhere if we open our eyes to seeing the divine in daily life."</blockquote>
-            <cite>Participant, IJS Young Adult Retreat, 2026</cite>
-          </div>
-          <div class="testimonial">
-            <blockquote>"I have learned to simultaneously thank my mind for doing its job beautifully, while also questioning its validity. Just because I thought it doesn’t make it true. If we can release the story behind the sensation or release our grip on the thought itself, then we can simply be with the present moment."</blockquote>
-            <cite><a href="https://www.meirahealing.com/blog-3-1/who-am-i-really">Dr. Marisa Kassimir, ND, Meira Healing</a></cite>
+            <blockquote>&ldquo;Jes holds a steady and compassionate presence as a facilitator that makes whatever I'm going through&mdash;whether physical discomfort or difficult mental patterns&mdash;feel more workable. With their grounded and wise guidance, transformation feels possible and gentle.&rdquo;</blockquote>
+            <cite>Kohenet Riv S, Cultural Organizer</cite>
           </div>
         </div>
       </div>
@@ -261,6 +289,10 @@
       <div class="body-col">
         <h2>About the teacher</h2>
         <p>Jes Golden, PhD is a philosopher and Jewish meditation teacher. They hold a PhD in Philosophy and explore questions about the nature of bodily awareness, contemplative practice, and knowledge. They teach with the Institute for Jewish Spirituality, Or HaLev, and RUACH and hold a research affiliation with the Meditation Research Program at Harvard Medical School / Mass General.</p>
+        <figure class="pull">
+          <blockquote>&ldquo;Jes is warm and welcoming, grounded and knowledgeable. I found their style to be non-judgmental and kind.&rdquo;</blockquote>
+          <figcaption><cite>Tehom participant</cite></figcaption>
+        </figure>
       </div>
     </div>
   </div>
@@ -271,6 +303,10 @@
     <span class="eyebrow">Register</span>
     <h2>Join the Winter 2027 Cohort</h2>
     <p><strong>Six Tuesdays, February 2 to March 16, 2027</strong> (no class February 16), 7:00 to 8:30 PM ET / 4:00 to 5:30 PM PT, on Zoom. All sessions are recorded.</p>
+    <div class="words">
+      <figure style="margin:0"><blockquote>&ldquo;Thought-provoking, enriching, humbling.&rdquo;</blockquote><figcaption><cite>Tehom participant</cite></figcaption></figure>
+      <figure style="margin:0"><blockquote>&ldquo;Cozy, deep, nourishing, joyful.&rdquo;</blockquote><figcaption><cite>Rabbi Leah Julian, Tehom participant</cite></figcaption></figure>
+    </div>
     <p>Choose the rate that fits your means.</p>
 
     <div class="tiers">
@@ -306,7 +342,7 @@
 <footer class="footer">
   <div class="footer-top" id="newsletter">
     <h2 class="footer-signup-title">Get updates on opportunities to practice &amp; reflections on the body &amp; ways of knowing</h2>
-    <form class="signup-form" id="newsletter-form" action="https://jesheppler.us21.list-manage.com/subscribe/post?u=e505378b7c51a355b4636ad74&amp;id=9735d9837b&amp;f_id=005ba4e6f0" method="post" target="mc-hidden-frame">
+    <form class="signup-form" id="newsletter-form" action="https://jesheppler.us21.list-manage.com/subscribe/post?u=e505378b7c51a355b4636ad74&amp;id=9735d9837b&amp;f_id=005ba4e6f0" method="post">
       <input type="text" name="FNAME" placeholder="First name" aria-label="First name" autocomplete="given-name">
       <input type="text" name="LNAME" placeholder="Last name" aria-label="Last name" autocomplete="family-name">
       <input type="email" name="EMAIL" placeholder="Email address" aria-label="Email address" autocomplete="email" required>
@@ -318,8 +354,7 @@
         <input type="text" name="contact_url" tabindex="-1" autocomplete="off" value="">
       </div>
     </form>
-    <p id="newsletter-thanks" class="signup-thanks" style="display:none;">Thank you—please check your inbox and click the confirmation link to finish subscribing.</p>
-    <iframe name="mc-hidden-frame" style="display:none;" title="hidden"></iframe>
+    <p id="newsletter-msg" class="signup-thanks" role="status" aria-live="polite" style="display:none;"></p>
   </div>
   <div class="footer-inner">
     <div class="wordmark">jes <span class="surname">golden</span></div>
@@ -333,18 +368,53 @@
         <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
-    <p class="fine">© 2026 Jes Golden | Somerville, MA | <a href="https://www.instagram.com/jes.golden">Instagram</a> | <a href="contact.html">Contact</a> | <a href="privacy.html">Privacy</a> | <a href="terms.html">Terms</a></p>
+    <p class="fine">© 2026 Jes Golden | Somerville, MA | <a href="https://www.instagram.com/jes.golden">Instagram</a> | <a href="contact.html">Contact</a> | <a href="privacy.html">Privacy</a> | <a href="terms.html">Terms</a> | <a href="accessibility.html">Accessibility</a></p>
   </div>
   <script>
-    document.getElementById('newsletter-form').addEventListener('submit', function(e) {
-      var form = this;
-      var trap = form.querySelector('[name="contact_url"]');
-      if (trap && trap.value !== '') { e.preventDefault(); return; }
-      setTimeout(function() {
-        form.style.display = 'none';
-        document.getElementById('newsletter-thanks').style.display = 'block';
-      }, 400);
+  (function() {
+    var form = document.getElementById('newsletter-form');
+    var msg = document.getElementById('newsletter-msg');
+    var btn = form.querySelector('button[type="submit"]');
+
+    function show(text) { msg.textContent = text; msg.style.display = 'block'; }
+
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      if (form.querySelector('[name="contact_url"]').value !== '') return;
+
+      var params = [];
+      form.querySelectorAll('input[name]').forEach(function(input) {
+        if (input.name === 'contact_url') return;
+        params.push(encodeURIComponent(input.name) + '=' + encodeURIComponent(input.value));
+      });
+
+      var cb = 'mcCallback' + Date.now();
+      var script = document.createElement('script');
+
+      window[cb] = function(data) {
+        delete window[cb];
+        script.remove();
+        btn.disabled = false;
+        if (data.result === 'success') {
+          form.style.display = 'none';
+          show('Thank you—please check your inbox and click the confirmation link to finish subscribing.');
+        } else {
+          var text = (data.msg || '').replace(/^\d+ - /, '').replace(/<[^>]*>/g, '');
+          if (/already subscribed/i.test(text)) text = "You're already on the list—thank you!";
+          show(text || 'Something went wrong. Please try again, or reach me through the contact page.');
+        }
+      };
+
+      script.onerror = function() {
+        btn.disabled = false;
+        show('Couldn’t reach the signup service. Please try again, or reach me through the contact page.');
+      };
+
+      btn.disabled = true;
+      script.src = form.action.replace('/post?', '/post-json?') + '&' + params.join('&') + '&c=' + cb;
+      document.body.appendChild(script);
     });
+  })();
   </script>
 </footer>
 
